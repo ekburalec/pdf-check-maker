@@ -184,7 +184,7 @@ def generate_pdf(invoice: dict, template_path: Path, output_dir: Path) -> Path:
         from weasyprint import HTML
     except (ImportError, OSError) as exc:
         raise InvoiceError('Не удалось загрузить WeasyPrint. Проверьте зависимости Python '
-                           'и Pango/GTK; инструкция находится в README.md. ' + str(exc)) from exc
+                           'и Pango/GTK. ' + str(exc)) from exc
     output_dir.mkdir(parents=True, exist_ok=True)
     safe_id = re.sub(r'[^\w-]', '_', invoice['invoice_id'])[:60] or 'invoice'
     stamp = datetime.now().strftime('%Y%m%d_%H%M%S')
