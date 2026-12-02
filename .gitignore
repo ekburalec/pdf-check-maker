@@ -1,8 +1,9 @@
-# Track runtime files, the README and Git configuration.
+# Track runtime files, project documentation and Git configuration.
 /*
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/PROMPT.md
 !/main.py
 !/requirements.txt
 !/assets/
