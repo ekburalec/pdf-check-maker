@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
-import pdf_generator as app
+import main as app
 
 
 class PDFTests(unittest.TestCase):

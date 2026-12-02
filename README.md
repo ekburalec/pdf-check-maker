@@ -11,7 +11,7 @@
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe pdf_generator.py
+.\.venv\Scripts\python.exe main.py
 ```
 
 Активация окружения необязательна: команды выше напрямую используют его Python.
@@ -31,7 +31,7 @@ pacman -S mingw-w64-ucrt-x86_64-pango
 
 ```powershell
 $env:WEASYPRINT_DLL_DIRECTORIES = 'D:\msys64\ucrt64\bin'
-.\.venv\Scripts\python.exe pdf_generator.py
+.\.venv\Scripts\python.exe main.py
 ```
 
 На компьютере разработки уже был установлен GTK3 Runtime, и WeasyPrint 70.0 успешно создал проверенные PDF с ним. В ограниченном окружении этот runtime выводит `Fontconfig error: No writable cache directories` и предупреждение об отсутствии HarfBuzz-Subset. Генерация проходит, кириллица и вёрстка проверены; сообщения библиотек не скрываются. Для новой установки используйте актуальную инструкцию выше.
@@ -44,7 +44,7 @@ $env:WEASYPRINT_DLL_DIRECTORIES = 'D:\msys64\ucrt64\bin'
 brew install weasyprint
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python pdf_generator.py
+.venv/bin/python main.py
 ```
 
 В коде предусмотрено открытие PDF командой `open`. Запуск на macOS не проверялся.
@@ -61,13 +61,13 @@ python3 -m venv .venv
 ## Запуск без меню
 
 ```powershell
-.\.venv\Scripts\python.exe pdf_generator.py --data data/invoices.csv --template templates/invoice.html --invoice-id INV-001
+.\.venv\Scripts\python.exe main.py --data data/invoices.csv --template templates/invoice.html --invoice-id INV-001
 ```
 
 Для генерации без открытия просмотрщика:
 
 ```powershell
-.\.venv\Scripts\python.exe pdf_generator.py --data data/invoices.json --template templates/invoice.html --invoice-id INV-002 --no-open
+.\.venv\Scripts\python.exe main.py --data data/invoices.json --template templates/invoice.html --invoice-id INV-002 --no-open
 ```
 
 Параметры `--data`, `--template`, `--invoice-id` указываются вместе. Относительные пути отсчитываются от папки проекта. Сгенерированные файлы имеют ID, время и уникальный суффикс в имени, чтобы повторный запуск не перезаписывал предыдущий документ.
@@ -124,7 +124,7 @@ CSV в UTF-8, разрешён BOM. Разделитель — запятая и
 ## Файлы проекта
 
 ```text
-pdf_generator.py       Программа
+main.py       Программа
 requirements.txt      Зависимости программы
 requirements-dev.txt  Дополнительная зависимость для проверок PDF
 PROMPT.md             Промпт и уточнения

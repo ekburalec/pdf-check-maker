@@ -7,7 +7,7 @@ from decimal import Decimal
 from pathlib import Path
 from unittest.mock import patch
 
-import pdf_generator as app
+import main as app
 
 
 class InvoiceTests(unittest.TestCase):

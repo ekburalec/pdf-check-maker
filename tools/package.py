@@ -4,7 +4,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ['pdf_generator.py', 'requirements.txt', 'requirements-dev.txt', '.gitignore', '.gitattributes',
+FILES = ['main.py', 'requirements.txt', 'requirements-dev.txt', '.gitignore', '.gitattributes',
          'README.md', 'PROMPT.md', 'CHECKLIST.md', 'OFFER.md', 'SUBMISSION.md',
          'VERIFICATION.md', 'output/.gitkeep', 'tools/package.py']
 FOLDERS = ['data', 'templates', 'assets', 'examples', 'tests']
