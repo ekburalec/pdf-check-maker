@@ -11,3 +11,5 @@ output/*
 .env
 .DS_Store
 /тз.txt
+/PROMPT.md
+/CHECKLIST.md
