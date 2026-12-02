@@ -1,7 +1,8 @@
-# Track only the runtime files and Git configuration.
+# Track runtime files, the README and Git configuration.
 /*
 !/.gitignore
 !/.gitattributes
+!/README.md
 !/main.py
 !/requirements.txt
 !/assets/
