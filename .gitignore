@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.video-analysis/
+tmp/
+dist/
+output/*
+!output/.gitkeep
+.env
+.DS_Store
+/тз.txt
